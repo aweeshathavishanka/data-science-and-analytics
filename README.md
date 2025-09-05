@@ -1,7 +1,3 @@
-Of course. Here is a comprehensive README file that combines the practical steps of your project with the underlying theory from your lab sheet. This version is designed to be a thorough and educational document for your GitHub portfolio.
-
------
-
 # Data Preprocessing and Feature Engineering: A Practical Guide
 
 This project demonstrates a complete data preprocessing workflow applied to the San Francisco Building Permits dataset. It serves as a practical implementation of the theoretical concepts covered in the **Data Science and Analytics (IT3080)** module at SLIIT, transforming a raw, complex dataset into a clean, analysis-ready format.
